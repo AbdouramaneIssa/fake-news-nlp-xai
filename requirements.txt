@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+jupyter
+
+# NLP
+nltk
+gensim
+transformers
+datasets
+accelerate
+
+# XAI
+lime
+eli5
+
+# PyTorch: install separately from https://pytorch.org (choose your CUDA version)
