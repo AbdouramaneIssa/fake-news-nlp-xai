@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Project ----
+data/*
+!data/README.md
+models/
+*.pt
+*.bin
+*.safetensors
+*.joblib
+*.pkl
+*.vec
+Claude outputs/
