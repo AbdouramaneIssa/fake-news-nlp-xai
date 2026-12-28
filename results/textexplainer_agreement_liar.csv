@@ -1,0 +1,15 @@
+id,source,DistilBERT,BiLSTM,DistilBERT ∩ BiLSTM,LogReg (exact),DistilBERT ∩ LogReg,BiLSTM ∩ LogReg
+8533.json,lime_ali,"majority, going, not, purpose, people","not, majority, of, are, to",2,"of, gambling, going, these, primary",1,1
+2894.json,lime_ali,"want, any, from, wilmington, town","dont, want, government, wilmington, they",2,"government, ohio, hasnt, any, this",1,1
+11373.json,lime_ali,"estimated, 200, artwork, forced, she","000, hillary, house, estimated, white",1,"white, 000, china, and, clinton",0,2
+6555.json,lime_ali,"republicans, supported, 2005, person, and","in, voting, republicans, legislation, 2005",2,"in, and, voting, says, early",1,2
+7565.json,lime_ali,"years, obama, mess, was, by","years, obama, the, during, multiplied",2,"obama, spending, of, bush, this",1,1
+13051.json,lime_ali,"the, countries, hussein, destruction, saddam","war, countries, of, us, in",1,"countries, opposed, of, hussein, in",2,3
+9957.json,lime_ali,"84, 36, 71, more, year","36, more, year, past, in",3,"more, of, drunk, arrested, in",1,2
+1964.json,lime_ali,"richest, sixth, michael, rep, s","u, rep, richest, sixth, congress",3,"rep, richest, is, says, in",2,2
+9762.json,lime_ali,"increased, tom, mayor, number, barrett","number, not, increased, tom, mayor",4,"tom, of, has, barrett, increased",3,2
+10739.json,lime_ali,"the, trafficking, human, bill, she","hyde, bill, amendmentlanguage, it, democratic",1,"bill, in, and, voted, admits",1,1
+2337.json,erreur_confiante_distilbert,"jennifer, outsider, carrolls, an","jennifer, carrolls, outsider, an",4,"carrolls, jennifer, an",3,3
+729.json,erreur_confiante_distilbert,"whether, government, out, giant, should","whether, on, government, should, aig",3,"government, whether, should, giant, out",5,3
+11080.json,erreur_confiante_distilbert,"in, highest, rate, second, country","in, highest, country, rate, texas",4,"in, highest, graduation, country, rate",4,4
+1681.json,erreur_confiante_distilbert,"percent, 20, were, 75, 40","percent, 20, 40, almost, u",3,"percent, of, government, 40, almost",2,3

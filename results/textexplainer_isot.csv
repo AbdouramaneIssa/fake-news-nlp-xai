@@ -1,0 +1,11 @@
+id,réel,source,modèle,caractères,méthode,score,KL,R²,variantes qui changent,principaux indices (poids)
+6347,vrai,bien_classe,distilbert_isot,False,LIME log-odds,,,0.47128535943409644,0.0,"'reuters' +0.10, 'donald' +0.03, 'said' +0.03, 'trump' +0.03, 'to' +0.02, 'election' +0.02, 'nov' +0.02, 'inquiry' +0.02"
+6347,vrai,bien_classe,distilbert_isot_strip,False,TextExplainer,0.9957359114008857,0.0048436429784807465,,0.0214,"'said' +2.65, 'on' +2.23, 'clinton' +2.10, 's' +1.92, 'a' +1.83, 'of' +1.53, 'election' +1.53, 'in' +1.41"
+35797,faux,bien_classe,distilbert_isot,False,LIME log-odds,,,0.6493284267543467,0.0,"'hillary' -0.08, 'video' -0.04, 'watch' -0.03, 's' -0.02, 'q' -0.02, 'is' -0.02, 'are' -0.02, 'can' -0.02"
+35797,faux,bien_classe,distilbert_isot_strip,False,LIME log-odds,,,0.697388267124276,0.0,"'hillary' -0.18, 'how' -0.06, 'great' -0.06, 'are' -0.06, 'watch' -0.05, 'votes' -0.05, 'nomination' -0.05, 'u' +0.05"
+37840,faux,erreur_confiante_strip,distilbert_isot,False,LIME log-odds,,,0.37742990187155545,0.0,"'s' -0.12, 'the' +0.07, 'mr' -0.05, 'which' -0.03, 'episode' -0.03, 'media' +0.03, 'made' +0.03, 'a' -0.03"
+37840,faux,erreur_confiante_strip,distilbert_isot_strip,False,TextExplainer,0.9189023720820971,0.11845250339244873,,0.59,"'the' -2.54, 'mr' -2.03, 'said' +1.65, 'late friday' +1.33, 'scenes from' +1.28, 's' -1.06, 'mr maduro' +1.04, 'social media' +0.97"
+17159,vrai,erreur_confiante_strip,distilbert_isot,False,TextExplainer,0.9937003795288951,0.0423055438645075,,0.4886,"'reuters' +6.61, 'reuters the' +2.15, 'i' -1.43, 'is' -0.82, 'world' +0.72, 'a' -0.61, 'and' -0.60, 'the' -0.57"
+17159,vrai,erreur_confiante_strip,distilbert_isot_strip,False,LIME log-odds,,,0.7366549836954718,0.0,"'s' -0.57, '2012' -0.56, 'china' +0.49, 'generation' -0.38, 'a' -0.38, 'class' -0.34, 'oyster' -0.30, 'this' -0.27"
+6347,vrai,bien_classe,distilbert_isot,True,TextExplainer,0.9263708085307139,0.12771949845966327,,0.4406,"'th' +4.39, 'y ' -2.13, 'n’' +2.00, 'nto' +1.98, 'e ' -1.80, '’s ' +1.73, '’s' +1.73, ') - ' +1.56"
+35797,faux,bien_classe,distilbert_isot,True,LIME log-odds,,,0.7025567866084628,0.0,"' ' -0.37, '.' -0.26, 'e' -0.17, 'i' -0.16, 't' -0.12, 'r' -0.11, 'a' -0.11, ',' -0.10"
