@@ -1,0 +1,67 @@
+modèle,id,seed,caractères,méthode,score,mean_KL_divergence,r2,variantes qui changent la classe,secondes,fidèle
+distilbert_liar2,8533.json,42,False,TextExplainer,0.9189,0.0064,,0.6834,1.6016,True
+distilbert_liar2,2894.json,42,False,LIME log-odds,,,0.751,0.004,4.7956,True
+distilbert_liar2,11373.json,42,False,TextExplainer,0.6875,0.0036,,0.625,6.6489,False
+distilbert_liar2,6555.json,42,False,TextExplainer,0.8912,0.0021,,0.8134,1.4999,True
+distilbert_liar2,7565.json,42,False,TextExplainer,0.8469,0.0033,,0.6622,3.1373,True
+distilbert_liar2,13051.json,42,False,TextExplainer,0.7613,0.0028,,0.612,6.9865,False
+distilbert_liar2,9957.json,42,False,TextExplainer,0.9304,0.0042,,0.3166,2.3127,True
+distilbert_liar2,1964.json,42,False,TextExplainer,0.9102,0.0053,,0.6228,2.2937,True
+distilbert_liar2,9762.json,42,False,TextExplainer,0.7999,0.0033,,0.6868,1.8497,False
+distilbert_liar2,10739.json,42,False,TextExplainer,0.9774,0.0103,,0.0228,2.3866,True
+distilbert_liar2,2337.json,42,False,LIME log-odds,,,0.8494,0.0,1.9422,True
+distilbert_liar2,729.json,42,False,LIME log-odds,,,0.615,0.0,2.4247,True
+distilbert_liar2,11080.json,42,False,TextExplainer,0.9397,0.0043,,0.1854,2.8821,True
+distilbert_liar2,1681.json,42,False,TextExplainer,0.9792,0.0026,,0.0858,3.2706,True
+bilstm_liar2,8533.json,42,False,TextExplainer,0.5706,0.0045,,0.1496,0.6939,False
+bilstm_liar2,2894.json,42,False,TextExplainer,0.9902,0.0017,,0.0168,0.9641,True
+bilstm_liar2,11373.json,42,False,TextExplainer,0.6466,0.0035,,0.3332,0.8201,False
+bilstm_liar2,6555.json,42,False,TextExplainer,0.9284,0.0014,,0.3768,0.7984,True
+bilstm_liar2,7565.json,42,False,TextExplainer,0.8449,0.0011,,0.3674,0.8403,True
+bilstm_liar2,13051.json,42,False,TextExplainer,0.727,0.0009,,0.476,1.062,False
+bilstm_liar2,9957.json,42,False,TextExplainer,0.9489,0.0022,,0.1824,0.7038,True
+bilstm_liar2,1964.json,42,False,TextExplainer,0.9139,0.0009,,0.225,0.8281,True
+bilstm_liar2,9762.json,42,False,TextExplainer,0.8885,0.0012,,0.3698,0.623,True
+bilstm_liar2,10739.json,42,False,TextExplainer,0.976,0.0009,,0.0436,1.0346,True
+bilstm_liar2,2337.json,42,False,LIME log-odds,,,0.9917,0.0,0.5668,True
+bilstm_liar2,729.json,42,False,LIME log-odds,,,0.9556,0.0,0.9018,True
+bilstm_liar2,11080.json,42,False,TextExplainer,0.985,0.0081,,0.0866,0.7296,True
+bilstm_liar2,1681.json,42,False,LIME log-odds,,,0.9667,0.0028,1.3941,True
+distilbert_liar2,8533.json,43,False,TextExplainer,0.9138,0.004,,0.6934,2.1322,True
+distilbert_liar2,2894.json,43,False,LIME log-odds,,,0.7624,0.0054,3.8132,True
+distilbert_liar2,11373.json,43,False,TextExplainer,0.7675,0.0022,,0.6034,2.5869,False
+distilbert_liar2,6555.json,43,False,TextExplainer,0.8318,0.0029,,0.8132,1.7062,True
+distilbert_liar2,7565.json,43,False,TextExplainer,0.905,0.0024,,0.6502,2.0127,True
+distilbert_liar2,13051.json,43,False,TextExplainer,0.7582,0.0025,,0.6048,2.6048,False
+distilbert_liar2,9957.json,43,False,TextExplainer,0.9218,0.0046,,0.318,2.41,True
+distilbert_liar2,1964.json,43,False,TextExplainer,0.9214,0.0042,,0.6346,2.1564,True
+distilbert_liar2,9762.json,43,False,TextExplainer,0.8185,0.0038,,0.6802,1.6798,True
+distilbert_liar2,10739.json,43,False,TextExplainer,0.9747,0.0027,,0.0224,3.0235,True
+distilbert_liar2,2337.json,43,False,LIME log-odds,,,0.852,0.0,2.1869,True
+distilbert_liar2,729.json,43,False,LIME log-odds,,,0.6114,0.0,2.3284,True
+distilbert_liar2,11080.json,43,False,TextExplainer,0.9352,0.0043,,0.184,2.86,True
+distilbert_liar2,1681.json,43,False,TextExplainer,0.978,0.006,,0.086,3.3189,True
+distilbert_liar2,8533.json,44,False,TextExplainer,0.9153,0.0043,,0.6932,1.563,True
+distilbert_liar2,2894.json,44,False,LIME log-odds,,,0.763,0.0048,3.5621,True
+distilbert_liar2,11373.json,44,False,TextExplainer,0.7563,0.0038,,0.6112,2.3391,False
+distilbert_liar2,6555.json,44,False,TextExplainer,0.7609,0.0047,,0.8162,1.5333,False
+distilbert_liar2,7565.json,44,False,TextExplainer,0.7802,0.0043,,0.6534,1.8259,False
+distilbert_liar2,13051.json,44,False,TextExplainer,0.7831,0.0021,,0.6196,3.5984,False
+distilbert_liar2,9957.json,44,False,TextExplainer,0.929,0.0073,,0.3162,2.7167,True
+distilbert_liar2,1964.json,44,False,TextExplainer,0.9133,0.0045,,0.6284,1.7682,True
+distilbert_liar2,9762.json,44,False,TextExplainer,0.8569,0.0032,,0.682,1.6452,True
+distilbert_liar2,10739.json,44,False,TextExplainer,0.9756,0.0025,,0.027,2.8236,True
+distilbert_liar2,2337.json,44,False,LIME log-odds,,,0.8558,0.0,2.8696,True
+distilbert_liar2,729.json,44,False,LIME log-odds,,,0.6166,0.0,2.363,True
+distilbert_liar2,11080.json,44,False,TextExplainer,0.9321,0.0075,,0.1938,1.7548,True
+distilbert_liar2,1681.json,44,False,TextExplainer,0.9745,0.0044,,0.0916,3.5673,True
+distilbert_isot,6347,42,False,LIME log-odds,,,0.4713,0.0,122.8269,False
+distilbert_isot_strip,6347,42,False,TextExplainer,0.9957,0.0048,,0.0214,64.1924,True
+distilbert_isot,35797,42,False,LIME log-odds,,,0.6493,0.0,116.3203,True
+distilbert_isot_strip,35797,42,False,LIME log-odds,,,0.6974,0.0,118.3123,True
+distilbert_isot,37840,42,False,LIME log-odds,,,0.3774,0.0,21.0984,False
+distilbert_isot_strip,37840,42,False,TextExplainer,0.9189,0.1185,,0.59,21.2877,False
+distilbert_isot,17159,42,False,TextExplainer,0.9937,0.0423,,0.4886,60.7779,True
+distilbert_isot_strip,17159,42,False,LIME log-odds,,,0.7367,0.0,118.6414,True
+distilbert_isot,6347,42,True,TextExplainer,0.9264,0.1277,,0.4406,29.6445,False
+distilbert_isot,35797,42,True,LIME log-odds,,,0.7026,0.0,33.6982,True
