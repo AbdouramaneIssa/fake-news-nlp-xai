@@ -1,6 +1,7 @@
 # Data (not committed)
 
-Put the raw files here; everything in `data/` except this README is git-ignored.
+Run `notebooks/00_download_data.ipynb` once: it downloads LIAR and ISOT into `data/raw/` and checks them.
+Everything in `data/` except this README is git-ignored.
 
 ```
 data/raw/liar/      train.tsv  valid.tsv  test.tsv
