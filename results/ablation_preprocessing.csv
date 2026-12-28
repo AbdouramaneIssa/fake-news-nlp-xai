@@ -1,0 +1,9 @@
+variant,liar2,isot,liar2_delta,isot_delta
+Texte brut,0.6143,0.9962,0.0,0.0
++ minuscules,0.6096,0.9955,-0.0047,-0.0007
++ suppression des URL,0.6143,0.9955,0.0,-0.0007
++ suppression des nombres,0.6129,0.9962,-0.0014,0.0
++ suppression de la ponctuation,0.6149,0.9868,0.0006,-0.0094
++ suppression des stopwords,0.6036,0.9955,-0.0108,-0.0007
++ lemmatisation,0.6176,0.996,0.0033,-0.0002
++ strip_source,0.6134,0.9936,-0.0009,-0.0026
