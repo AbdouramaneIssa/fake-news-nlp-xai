@@ -1,0 +1,5 @@
+température,prompt,change vs température 0 (seed 43),change vs température 0 (seed 44),désaccord entre les 2 relances,macro-F1 relance 43,macro-F1 relance 44
+0.7,zeroshot,0.0,0.0,0.0,0.4586,0.4586
+0.7,fewshot,0.0,0.0,0.0,0.5308,0.5308
+1.0,zeroshot,0.0,0.0,0.0,0.4586,0.4586
+1.0,fewshot,0.0,0.0,0.0,0.5308,0.5308
