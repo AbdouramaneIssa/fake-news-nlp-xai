@@ -8,6 +8,8 @@ reflect real understanding or dataset shortcuts (style, topic, source artifacts)
 
 **Team:** ABDOURAMANE Issa, Ali SIDIBE, Vakaramoko DIOMANDE
 
+**Team guide (in French): [`docs/GUIDE_EQUIPE.md`](docs/GUIDE_EQUIPE.md)** - who does what, conventions, checklists.
+
 ## Datasets
 
 | Dataset | Level | Role |
