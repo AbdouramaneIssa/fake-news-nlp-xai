@@ -73,7 +73,7 @@ il télécharge LIAR (site de l'auteur) et ISOT (Kaggle, via `kagglehub`, sans c
 - **Source :** archive officielle `liar_dataset.zip` de William Yang Wang (UCSB), téléchargée par le notebook 00.
 - **Lecture :** `sep="\t"`, `header=None`, `quoting=csv.QUOTE_NONE` et `dtype={"label": str}`
   (sinon pandas peut lire `true` / `false` comme des booléens). Voir la fonction `read_liar` du notebook 00.
-- **Fichiers :** `train.tsv` (10 240), `valid.tsv` (1 284), `test.tsv` (1 267). **On garde ce split officiel.**
+- **Fichiers :** `train.tsv` (10 269), `valid.tsv` (1 284), `test.tsv` (1 283). **On garde ce split officiel.**
 - **Colonnes (TSV sans en-tête, 14 colonnes) :**
 
 | # | Colonne | Exemple / remarque |
@@ -164,8 +164,14 @@ results/predictions/<dataset>_<setting>_<model>.csv
 ```
 
 - `<dataset>` : `liar6`, `liar2` (binaire), `isot`
-- `<setting>` : `text` (texte seul) ou `textmeta` (texte + métadonnées, LIAR seulement)
-- `<model>` : `majority`, `tfidf_lr`, `tfidf_svm`, `tfidf_nb`, `bilstm_glove`, `distilbert`, `llm_zeroshot`, `llm_fewshot`
+- `<setting>` (réglages utilisés par A dans `02_baselines`) :
+  - `text` : texte seul ;
+  - `textstrip` : texte sans les marques de source (ISOT, `strip_source=True`) ;
+  - `textmeta` : texte + orateur, parti, État, sujet, **sans** historique (LIAR, réglage de référence) ;
+  - `textmetahist` : texte + métadonnées **avec** historique (LIAR, **contient la fuite du label**) ;
+  - `meta` / `metahist` : métadonnées seules, sans / avec historique (LIAR).
+- `<model>` : `majority`, `tfidf_lr`, `tfidf_svm`, `tfidf_nb`, `tfidf_char_lr` (et `_svm`, `_nb`), `lr` / `svm` (métadonnées seules),
+  `bilstm_glove`, `distilbert`, `llm_zeroshot`, `llm_fewshot`
 
 Exemple : `results/predictions/liar2_text_tfidf_lr.csv`
 
@@ -178,8 +184,8 @@ Exemple : `results/predictions/liar2_text_tfidf_lr.csv`
 | `y_pred` | label prédit (entier) |
 | `proba_0`, `proba_1`, … | probabilité de chaque classe (une colonne par classe) |
 
-Pour un SVM linéaire sans probabilité, mettre le score de décision dans `score_1`, ou calibrer avec
-`CalibratedClassifierCV`. L'écrire dans le notebook.
+Pour un SVM linéaire sans probabilité, on écrit le score de décision : `score_1` en binaire, `score_0` … `score_5`
+en 6 classes (c'est ce que fait `02_baselines`). **C : le code d'évaluation doit accepter `proba_*` ou `score_*`.**
 
 Une fonction commune `save_predictions(df, dataset, setting, model)` sera ajoutée dans `src/utils.py`
 (par C, au début), pour que tout le monde écrive exactement le même format.
@@ -230,6 +236,15 @@ pip install -r requirements.txt
 PyTorch s'installe à part, depuis pytorch.org, avec la version CUDA de sa machine. Les modèles lourds
 (DistilBERT) tournent chez B, qui a un GPU. Colab est une alternative.
 
+### 3.7 Modèles entraînés
+
+`models/` n'est pas sur GitHub. Pour récupérer les modèles de A (`tfidf_lr_liar2.joblib`, etc., utilisés par
+LIME, ELI5 et la robustesse), relancer `02_baselines.ipynb` : c'est rapide, car les hyperparamètres trouvés sont
+gardés dans `results/best_params.json` (`RETUNE = False`).
+
+**Tailles des données, pour vérifier son installation :** `python -m src.data` doit afficher LIAR 10 269 / 1 284 / 1 283
+et ISOT 27 045 / 5 796 / 5 796 (après déduplication).
+
 ---
 
 ## 4. Personne A : Ali SIDIBE
@@ -255,7 +270,8 @@ load_isot()                               # -> DataFrame (title, text, date, lab
      d'articles ont été retirés.
   4. Split **stratifié 70 / 15 / 15** avec `SEED`.
   5. Sauver les ids de chaque split dans `data/processed/isot_split.csv` pour que tout le monde ait
-     exactement le même découpage.
+     exactement le même découpage. **Ce fichier est versionné** (il ne contient que des identifiants) :
+     `load_isot()` le relit au lieu de refaire le split.
 - Vérifier : aucun texte du test n'apparaît dans le train (après normalisation des espaces et de la casse).
 
 **Fini quand :** `from src.data import load_liar, load_isot` marche pour tous les membres, que les tailles
