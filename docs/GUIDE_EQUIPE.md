@@ -63,13 +63,16 @@ Pour chaque niveau, on doit répondre à la question : **est-ce que le gain vaut
 
 ## 2. Les données
 
-Rien n'est mis sur GitHub : chacun télécharge les fichiers et les place dans `data/raw/`
-(voir `data/README.md`).
+Rien n'est mis sur GitHub. **Chacun lance une seule fois `notebooks/00_download_data.ipynb`** :
+il télécharge LIAR (site de l'auteur) et ISOT (Kaggle, via `kagglehub`, sans compte), les range dans
+`data/raw/` et vérifie le nombre de lignes. Options dans la 1re cellule : WELFake et GloVe (pour B).
 
 ### 2.1 LIAR (obligatoire, jeu principal)
 
 - **Contenu :** environ 12 800 déclarations politiques courtes (une phrase), annotées par PolitiFact.
-- **Source :** archive `liar_dataset.zip` publiée par William Yang Wang (UCSB), à vérifier au téléchargement.
+- **Source :** archive officielle `liar_dataset.zip` de William Yang Wang (UCSB), téléchargée par le notebook 00.
+- **Lecture :** `sep="\t"`, `header=None`, `quoting=csv.QUOTE_NONE` et `dtype={"label": str}`
+  (sinon pandas peut lire `true` / `false` comme des booléens). Voir la fonction `read_liar` du notebook 00.
 - **Fichiers :** `train.tsv` (10 240), `valid.tsv` (1 284), `test.tsv` (1 267). **On garde ce split officiel.**
 - **Colonnes (TSV sans en-tête, 14 colonnes) :**
 
@@ -95,7 +98,7 @@ Rien n'est mis sur GitHub : chacun télécharge les fichiers et les place dans `
 
 - **Contenu :** environ 44 000 articles (`True.csv` environ 21 000, `Fake.csv` environ 23 000),
   colonnes `title, text, subject, date`.
-- **Source :** site de l'université de Victoria (ISOT) ou la copie Kaggle « Fake and Real News Dataset ».
+- **Source :** copie Kaggle « Fake and Real News Dataset » (`clmentbisaillon/fake-and-real-news-dataset`), téléchargée par le notebook 00.
 - **Pas de split officiel :** A le construit (voir 4.1).
 - **Alternative :** WELFake (`title, text, label`). Vérifier la convention du label (0/1) dans la
   documentation avant de l'utiliser.
@@ -129,6 +132,7 @@ docs/                ce guide
 
 | Notebook | Responsable |
 |---|---|
+| `00_download_data.ipynb` | déjà prêt : à lancer une fois par chacun |
 | `01_exploration.ipynb` | A |
 | `02_baselines.ipynb` | A |
 | `03_bilstm_glove.ipynb` | B |
