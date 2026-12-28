@@ -1,0 +1,12 @@
+feature,baisse_macro_f1,ecart_type,setting
+déclaration,0.0559,0.0066,textmetahist
+orateur,0.0181,0.0073,textmetahist
+parti,0.0122,0.0063,textmetahist
+État,-0.0002,0.005,textmetahist
+sujet,0.0125,0.0068,textmetahist
+historique (5 compteurs),0.084,0.0097,textmetahist
+déclaration,0.0551,0.0058,textmeta
+orateur,0.0354,0.0079,textmeta
+parti,0.0179,0.0072,textmeta
+État,-0.002,0.0046,textmeta
+sujet,0.0111,0.0077,textmeta
