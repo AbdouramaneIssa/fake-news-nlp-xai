@@ -1,0 +1,29 @@
+dataset,artifact,pct_fake,pct_real,gap
+isot,« Reuters »,1.29,99.8,98.51
+isot,« (Reuters) »,0.02,99.22,99.2
+isot,début « VILLE (Reuters) - »,0.0,98.49,98.49
+isot,« Featured image »,47.24,0.0,-47.24
+isot,« Getty Images »,22.61,0.0,-22.61
+isot,mot « via »,55.58,2.19,-53.39
+isot,URL,24.15,0.21,-23.94
+isot,mention @,26.9,1.25,-25.65
+isot,point d'exclamation,31.93,3.59,-28.34
+isot,point d'interrogation,49.31,6.42,-42.89
+isot,"apostrophe effacée (« don t », « it s »)",78.84,10.85,-67.99
+isot,guillemets ou apostrophes courbes (“ ” ’),0.0,51.36,51.36
+isot,mot en MAJUSCULES (4 lettres ou plus),47.66,94.86,47.2
+isot,chiffre,81.77,80.52,-1.25
+liar2,« Reuters »,0.0,0.0,0.0
+liar2,« (Reuters) »,0.0,0.0,0.0
+liar2,début « VILLE (Reuters) - »,0.0,0.0,0.0
+liar2,« Featured image »,0.0,0.0,0.0
+liar2,« Getty Images »,0.0,0.0,0.0
+liar2,mot « via »,0.0,0.05,0.05
+liar2,URL,0.0,0.0,0.0
+liar2,mention @,0.09,0.09,0.0
+liar2,point d'exclamation,0.8,0.42,-0.38
+liar2,point d'interrogation,0.78,0.62,-0.16
+liar2,"apostrophe effacée (« don t », « it s »)",0.0,0.0,0.0
+liar2,guillemets ou apostrophes courbes (“ ” ’),0.0,0.0,0.0
+liar2,mot en MAJUSCULES (4 lettres ou plus),2.27,2.04,-0.23
+liar2,chiffre,33.22,43.83,10.61

@@ -1,0 +1,6 @@
+total de l'historique,n,LogReg texte + méta + historique,LogReg texte + méta,"boosting, compteurs seuls"
+0,31,0.8065,0.8065,1.0
+1,199,0.593,0.5477,0.9799
+2 à 5,253,0.6166,0.6245,0.7115
+6 à 20,240,0.675,0.6625,0.6
+plus de 20,561,0.6791,0.6756,0.6346

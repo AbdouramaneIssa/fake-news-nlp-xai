@@ -1,0 +1,11 @@
+id,bien_classe,n_mots,recouvrement_mot_2000,recouvrement_bigrammes_2000,stabilite_2000,recouvrement_mot_500,recouvrement_bigrammes_500,stabilite_500
+8533.json,True,16,3.6,3.6,3,3.8,3.2,3
+2894.json,True,14,3.0,4.0,4,2.6,4.2,3
+11373.json,True,25,3.0,3.0,4,3.6,3.0,4
+6555.json,True,11,4.8,4.0,4,4.4,4.0,4
+7565.json,True,19,4.0,4.2,4,3.8,4.2,4
+13051.json,False,19,4.0,3.2,4,4.0,3.0,4
+9957.json,False,22,4.0,5.0,5,4.0,5.0,5
+1964.json,False,11,5.0,4.0,5,5.0,4.0,5
+9762.json,False,13,4.0,5.0,5,4.0,5.0,5
+10739.json,False,18,3.0,4.0,5,3.0,4.0,5
