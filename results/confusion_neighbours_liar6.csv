@@ -1,0 +1,5 @@
+modèle,erreurs,distance 1,distance 2,distance ≥ 3,distance moyenne,traverse vrai/faux
+TF-IDF (tfidf_char_lr),948,0.4209,0.2605,0.3186,2.0918,0.5253
+BiLSTM (bilstm_glove),942,0.4501,0.2569,0.293,1.9735,0.5446
+DistilBERT (distilbert),924,0.4491,0.2933,0.2576,1.9524,0.5043
+erreurs au hasard (référence),924,0.358,0.2794,0.3626,2.2091,0.6
