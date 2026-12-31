@@ -1,0 +1,241 @@
+classe,rang,feature,poids,jeu,représentation,modèle,catégorie
+vrai,1,than,2.6588,liar2,mots,tfidf_lr_liar2,style
+vrai,2,since,2.2984,liar2,mots,tfidf_lr_liar2,style
+vrai,3,percent,2.2883,liar2,mots,tfidf_lr_liar2,style
+vrai,4,more,2.1283,liar2,mots,tfidf_lr_liar2,style
+vrai,5,of,1.934,liar2,mots,tfidf_lr_liar2,style
+vrai,6,million,1.7781,liar2,mots,tfidf_lr_liar2,style
+vrai,7,day,1.7392,liar2,mots,tfidf_lr_liar2,style
+vrai,8,georgia,1.6888,liar2,mots,tfidf_lr_liar2,sujet
+vrai,9,countries,1.6688,liar2,mots,tfidf_lr_liar2,sujet
+vrai,10,and,1.6634,liar2,mots,tfidf_lr_liar2,style
+vrai,11,average,1.5871,liar2,mots,tfidf_lr_liar2,style
+vrai,12,times,1.499,liar2,mots,tfidf_lr_liar2,style
+vrai,13,debt,1.4501,liar2,mots,tfidf_lr_liar2,sujet
+vrai,14,still,1.4419,liar2,mots,tfidf_lr_liar2,style
+vrai,15,000,1.4301,liar2,mots,tfidf_lr_liar2,style
+vrai,16,cut,1.4151,liar2,mots,tfidf_lr_liar2,sujet
+vrai,17,more than,1.3755,liar2,mots,tfidf_lr_liar2,style
+vrai,18,in,1.3549,liar2,mots,tfidf_lr_liar2,style
+vrai,19,he,1.3409,liar2,mots,tfidf_lr_liar2,style
+vrai,20,three,1.3172,liar2,mots,tfidf_lr_liar2,style
+faux,1,wisconsin,-1.7874,liar2,mots,tfidf_lr_liar2,sujet
+faux,2,obamacare,-1.7812,liar2,mots,tfidf_lr_liar2,sujet
+faux,3,obama,-1.6186,liar2,mots,tfidf_lr_liar2,sujet
+faux,4,rep,-1.4777,liar2,mots,tfidf_lr_liar2,sujet
+faux,5,government,-1.3294,liar2,mots,tfidf_lr_liar2,sujet
+faux,6,will,-1.3278,liar2,mots,tfidf_lr_liar2,style
+faux,7,obamas,-1.2045,liar2,mots,tfidf_lr_liar2,sujet
+faux,8,president,-1.2034,liar2,mots,tfidf_lr_liar2,sujet
+faux,9,walker,-1.1813,liar2,mots,tfidf_lr_liar2,sujet
+faux,10,scott walker,-1.1754,liar2,mots,tfidf_lr_liar2,sujet
+faux,11,to,-1.1734,liar2,mots,tfidf_lr_liar2,style
+faux,12,care,-1.1592,liar2,mots,tfidf_lr_liar2,sujet
+faux,13,your,-1.1543,liar2,mots,tfidf_lr_liar2,style
+faux,14,says,-1.0627,liar2,mots,tfidf_lr_liar2,artefact de source
+faux,15,care law,-1.022,liar2,mots,tfidf_lr_liar2,sujet
+faux,16,be,-1.0211,liar2,mots,tfidf_lr_liar2,style
+faux,17,has been,-1.011,liar2,mots,tfidf_lr_liar2,style
+faux,18,is,-0.9748,liar2,mots,tfidf_lr_liar2,style
+faux,19,group,-0.9211,liar2,mots,tfidf_lr_liar2,sujet
+faux,20,nothing,-0.9174,liar2,mots,tfidf_lr_liar2,style
+vrai,1,than,1.1068,liar2,mots,tfidf_svm_liar2,style
+vrai,2,since,0.9957,liar2,mots,tfidf_svm_liar2,style
+vrai,3,percent,0.9534,liar2,mots,tfidf_svm_liar2,style
+vrai,4,more,0.8714,liar2,mots,tfidf_svm_liar2,style
+vrai,5,of,0.8113,liar2,mots,tfidf_svm_liar2,style
+vrai,6,day,0.7841,liar2,mots,tfidf_svm_liar2,style
+vrai,7,million,0.7619,liar2,mots,tfidf_svm_liar2,style
+vrai,8,georgia,0.7519,liar2,mots,tfidf_svm_liar2,sujet
+vrai,9,countries,0.7426,liar2,mots,tfidf_svm_liar2,sujet
+vrai,10,and,0.7068,liar2,mots,tfidf_svm_liar2,style
+vrai,11,average,0.7043,liar2,mots,tfidf_svm_liar2,style
+vrai,12,debt,0.6617,liar2,mots,tfidf_svm_liar2,sujet
+vrai,13,he,0.6399,liar2,mots,tfidf_svm_liar2,style
+vrai,14,times,0.6383,liar2,mots,tfidf_svm_liar2,style
+vrai,15,cut,0.6225,liar2,mots,tfidf_svm_liar2,sujet
+vrai,16,000,0.6193,liar2,mots,tfidf_svm_liar2,style
+vrai,17,still,0.6175,liar2,mots,tfidf_svm_liar2,style
+vrai,18,three,0.5834,liar2,mots,tfidf_svm_liar2,style
+vrai,19,american,0.5573,liar2,mots,tfidf_svm_liar2,sujet
+vrai,20,more than,0.5475,liar2,mots,tfidf_svm_liar2,style
+faux,1,wisconsin,-0.7809,liar2,mots,tfidf_svm_liar2,sujet
+faux,2,obamacare,-0.7485,liar2,mots,tfidf_svm_liar2,sujet
+faux,3,obama,-0.7027,liar2,mots,tfidf_svm_liar2,sujet
+faux,4,rep,-0.6269,liar2,mots,tfidf_svm_liar2,sujet
+faux,5,will,-0.6008,liar2,mots,tfidf_svm_liar2,style
+faux,6,government,-0.5882,liar2,mots,tfidf_svm_liar2,sujet
+faux,7,obamas,-0.5224,liar2,mots,tfidf_svm_liar2,sujet
+faux,8,scott walker,-0.5203,liar2,mots,tfidf_svm_liar2,sujet
+faux,9,walker,-0.5158,liar2,mots,tfidf_svm_liar2,sujet
+faux,10,to,-0.5106,liar2,mots,tfidf_svm_liar2,style
+faux,11,your,-0.506,liar2,mots,tfidf_svm_liar2,style
+faux,12,president,-0.4928,liar2,mots,tfidf_svm_liar2,sujet
+faux,13,says,-0.4763,liar2,mots,tfidf_svm_liar2,artefact de source
+faux,14,care,-0.4659,liar2,mots,tfidf_svm_liar2,sujet
+faux,15,has been,-0.4562,liar2,mots,tfidf_svm_liar2,style
+faux,16,be,-0.4327,liar2,mots,tfidf_svm_liar2,style
+faux,17,scott,-0.426,liar2,mots,tfidf_svm_liar2,sujet
+faux,18,group,-0.4207,liar2,mots,tfidf_svm_liar2,sujet
+faux,19,white,-0.4123,liar2,mots,tfidf_svm_liar2,sujet
+faux,20,nothing,-0.4092,liar2,mots,tfidf_svm_liar2,style
+vrai,1,than ,0.405,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,2,than,0.4038,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,3,han ,0.4013,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,4, than,0.3983,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,5,han,0.3762,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,6, 1,0.3555,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,7, of ,0.3383,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,8,of ,0.3349,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,9,more,0.3302,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,10, more,0.3285,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,11, of,0.3262,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,12,more ,0.3248,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,13,of,0.3244,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,14,f ,0.3173,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,15, mor,0.3151,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,16,ce,0.3103,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,17,mor,0.3088,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,18,ore ,0.3058,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,19, perc,0.2996,liar2,caractères,tfidf_char_lr_liar2,style
+vrai,20, per,0.2963,liar2,caractères,tfidf_char_lr_liar2,style
+faux,1,car,-0.3317,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,2,care,-0.3195,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,3,ba,-0.3119,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,4,ama,-0.3104,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,5, ob,-0.3,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,6,obam,-0.296,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,7,obama,-0.296,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,8, obam,-0.2959,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,9, oba,-0.2959,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,10,bama,-0.2911,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,11,bam,-0.289,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,12,oba,-0.2876,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,13,care ,-0.2642,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,14,ob,-0.264,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,15, to ,-0.2621,liar2,caractères,tfidf_char_lr_liar2,style
+faux,16,ma,-0.2435,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,17,to ,-0.2374,liar2,caractères,tfidf_char_lr_liar2,style
+faux,18,oc,-0.2335,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,19, ca,-0.2294,liar2,caractères,tfidf_char_lr_liar2,sujet
+faux,20,bo,-0.2283,liar2,caractères,tfidf_char_lr_liar2,sujet
+vrai,1,reuters,33.3432,isot,mots,tfidf_lr_isot,artefact de source
+vrai,2,said,19.8046,isot,mots,tfidf_lr_isot,style
+vrai,3,washington reuters,15.1186,isot,mots,tfidf_lr_isot,artefact de source
+vrai,4,said on,13.3875,isot,mots,tfidf_lr_isot,style
+vrai,5,washington,9.9758,isot,mots,tfidf_lr_isot,artefact de source
+vrai,6,reuters the,9.6715,isot,mots,tfidf_lr_isot,artefact de source
+vrai,7,on,9.0799,isot,mots,tfidf_lr_isot,style
+vrai,8,on tuesday,9.0319,isot,mots,tfidf_lr_isot,style
+vrai,9,on wednesday,8.7946,isot,mots,tfidf_lr_isot,style
+vrai,10,said in,8.4683,isot,mots,tfidf_lr_isot,style
+vrai,11,president donald,8.4564,isot,mots,tfidf_lr_isot,style
+vrai,12,on thursday,8.3622,isot,mots,tfidf_lr_isot,style
+vrai,13,on friday,7.8409,isot,mots,tfidf_lr_isot,style
+vrai,14,he said,7.6586,isot,mots,tfidf_lr_isot,style
+vrai,15,reuters president,7.5348,isot,mots,tfidf_lr_isot,artefact de source
+vrai,16,on monday,7.4688,isot,mots,tfidf_lr_isot,style
+vrai,17,said the,6.8472,isot,mots,tfidf_lr_isot,style
+vrai,18,republican,6.6185,isot,mots,tfidf_lr_isot,sujet
+vrai,19,tuesday,6.6131,isot,mots,tfidf_lr_isot,style
+vrai,20,wednesday,6.5297,isot,mots,tfidf_lr_isot,style
+faux,1,via,-17.5281,isot,mots,tfidf_lr_isot,artefact de source
+faux,2,read more,-10.0834,isot,mots,tfidf_lr_isot,artefact de source
+faux,3,image,-9.078,isot,mots,tfidf_lr_isot,artefact de source
+faux,4,featured image,-8.7891,isot,mots,tfidf_lr_isot,artefact de source
+faux,5,featured,-8.737,isot,mots,tfidf_lr_isot,artefact de source
+faux,6,read,-8.5844,isot,mots,tfidf_lr_isot,artefact de source
+faux,7,this,-8.1496,isot,mots,tfidf_lr_isot,style
+faux,8,just,-7.9911,isot,mots,tfidf_lr_isot,style
+faux,9,image via,-7.9559,isot,mots,tfidf_lr_isot,artefact de source
+faux,10,obama,-7.7515,isot,mots,tfidf_lr_isot,sujet
+faux,11,president trump,-7.3322,isot,mots,tfidf_lr_isot,style
+faux,12,gop,-7.2526,isot,mots,tfidf_lr_isot,style
+faux,13,the us,-7.0219,isot,mots,tfidf_lr_isot,style
+faux,14,us,-6.9176,isot,mots,tfidf_lr_isot,style
+faux,15,watch,-6.5437,isot,mots,tfidf_lr_isot,style
+faux,16,america,-6.2355,isot,mots,tfidf_lr_isot,sujet
+faux,17,getty,-6.126,isot,mots,tfidf_lr_isot,artefact de source
+faux,18,mr,-6.0371,isot,mots,tfidf_lr_isot,style
+faux,19,you,-6.0103,isot,mots,tfidf_lr_isot,style
+faux,20,president obama,-5.9854,isot,mots,tfidf_lr_isot,sujet
+vrai,1,reuters,15.2272,isot,mots,tfidf_svm_isot,artefact de source
+vrai,2,washington reuters,5.3751,isot,mots,tfidf_svm_isot,artefact de source
+vrai,3,said,5.034,isot,mots,tfidf_svm_isot,style
+vrai,4,reuters the,3.5081,isot,mots,tfidf_svm_isot,artefact de source
+vrai,5,said on,3.0332,isot,mots,tfidf_svm_isot,style
+vrai,6,on,2.9045,isot,mots,tfidf_svm_isot,style
+vrai,7,washington,2.6797,isot,mots,tfidf_svm_isot,artefact de source
+vrai,8,reuters president,2.6035,isot,mots,tfidf_svm_isot,artefact de source
+vrai,9,on tuesday,2.5962,isot,mots,tfidf_svm_isot,style
+vrai,10,on wednesday,2.4982,isot,mots,tfidf_svm_isot,style
+vrai,11,on thursday,2.4085,isot,mots,tfidf_svm_isot,style
+vrai,12,president donald,2.2494,isot,mots,tfidf_svm_isot,style
+vrai,13,on friday,2.2457,isot,mots,tfidf_svm_isot,style
+vrai,14,said in,2.145,isot,mots,tfidf_svm_isot,style
+vrai,15,york reuters,2.0316,isot,mots,tfidf_svm_isot,artefact de source
+vrai,16,on monday,1.9865,isot,mots,tfidf_svm_isot,style
+vrai,17,republican,1.8434,isot,mots,tfidf_svm_isot,sujet
+vrai,18,nov,1.7232,isot,mots,tfidf_svm_isot,style
+vrai,19,had,1.5217,isot,mots,tfidf_svm_isot,style
+vrai,20,in,1.5043,isot,mots,tfidf_svm_isot,style
+faux,1,via,-6.6795,isot,mots,tfidf_svm_isot,artefact de source
+faux,2,read more,-4.1437,isot,mots,tfidf_svm_isot,artefact de source
+faux,3,president trump,-2.8666,isot,mots,tfidf_svm_isot,style
+faux,4,read,-2.7667,isot,mots,tfidf_svm_isot,artefact de source
+faux,5,the us,-2.3634,isot,mots,tfidf_svm_isot,style
+faux,6,sen,-2.3459,isot,mots,tfidf_svm_isot,style
+faux,7,image,-2.2336,isot,mots,tfidf_svm_isot,artefact de source
+faux,8,featured image,-2.22,isot,mots,tfidf_svm_isot,artefact de source
+faux,9,featured,-2.1506,isot,mots,tfidf_svm_isot,artefact de source
+faux,10,mr,-2.0662,isot,mots,tfidf_svm_isot,style
+faux,11,gop,-2.0436,isot,mots,tfidf_svm_isot,style
+faux,12,obama,-1.9749,isot,mots,tfidf_svm_isot,sujet
+faux,13,just,-1.9579,isot,mots,tfidf_svm_isot,style
+faux,14,this,-1.9214,isot,mots,tfidf_svm_isot,style
+faux,15,rep,-1.8802,isot,mots,tfidf_svm_isot,style
+faux,16,image via,-1.85,isot,mots,tfidf_svm_isot,artefact de source
+faux,17,watch,-1.7991,isot,mots,tfidf_svm_isot,style
+faux,18,ap,-1.6702,isot,mots,tfidf_svm_isot,artefact de source
+faux,19,getty,-1.6186,isot,mots,tfidf_svm_isot,artefact de source
+faux,20,president obama,-1.6025,isot,mots,tfidf_svm_isot,sujet
+vrai,1, - ,9.9544,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,2,- ,9.8176,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,3, -,9.8112,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,4,reut,8.503,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,5,reute,8.4705,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,6,euter,8.4658,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,7,eute,8.463,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,8,reu,8.4456,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,9,uters,8.422,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,10,eut,8.4096,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,11, “,8.3548,isot,caractères,tfidf_char_lr_isot,style
+vrai,12,uter,8.3463,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,13,” ,8.2566,isot,caractères,tfidf_char_lr_isot,style
+vrai,14,’s,7.9917,isot,caractères,tfidf_char_lr_isot,style
+vrai,15,’s ,7.9742,isot,caractères,tfidf_char_lr_isot,style
+vrai,16,(reut,7.9159,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,17,(reu,7.9159,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,18, (reu,7.9138,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,19,(re,7.913,isot,caractères,tfidf_char_lr_isot,artefact de source
+vrai,20, (re,7.9113,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,1,.t,-8.9877,isot,caractères,tfidf_char_lr_isot,style
+faux,2,.th,-8.2806,isot,caractères,tfidf_char_lr_isot,style
+faux,3,.the,-7.9087,isot,caractères,tfidf_char_lr_isot,style
+faux,4,.the ,-7.7937,isot,caractères,tfidf_char_lr_isot,style
+faux,5, s ,-5.982,isot,caractères,tfidf_char_lr_isot,style
+faux,6,.a,-5.743,isot,caractères,tfidf_char_lr_isot,style
+faux,7,: ,-5.6162,isot,caractères,tfidf_char_lr_isot,style
+faux,8, t ,-4.822,isot,caractères,tfidf_char_lr_isot,style
+faux,9,.i,-4.7385,isot,caractères,tfidf_char_lr_isot,style
+faux,10,via,-4.1679,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,11,via:,-4.1378,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,12,via: ,-4.0748,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,13,a:,-4.0058,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,14,ia:,-3.9992,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,15,ia: ,-3.9149,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,16,a: ,-3.8716,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,17,e:,-3.4731,isot,caractères,tfidf_char_lr_isot,style
+faux,18, via,-3.4196,isot,caractères,tfidf_char_lr_isot,artefact de source
+faux,19,.f,-3.402,isot,caractères,tfidf_char_lr_isot,style
+faux,20,! ,-3.3805,isot,caractères,tfidf_char_lr_isot,style
