@@ -1,0 +1,5 @@
+jeu,classe,communs (/20),Jaccard,seulement LogReg,seulement SVM
+liar2,vrai,19,0.905,in,american
+liar2,faux,18,0.818,"care law, is","scott, white"
+isot,vrai,16,0.667,"he said, said the, tuesday, wednesday","had, in, nov, york reuters"
+isot,faux,17,0.739,"america, us, you","ap, rep, sen"

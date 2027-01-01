@@ -1,7 +1,7 @@
 # Core
 numpy
 pandas
-scikit-learn
+scikit-learn==1.7.2   # version des modèles sauvés (models/*.joblib), compatible avec eli5
 matplotlib
 seaborn
 tqdm
