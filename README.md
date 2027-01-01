@@ -77,9 +77,16 @@ Test set, macro-F1 (mean ± std over seeds 42-44 for the neural models).
 - **LIAR:** every model plateaus around 0.63. DistilBERT ties with TF-IDF + SVM for about 260 times the training
   time. Metadata alone (speaker, party, state, subject) score as well as the text, and the credit-history counts
   leak the label.
-- **ISOT is too easy:** removing the Reuters marks costs only 0.3 to 0.5 point, because the shortcuts are
+- **ISOT is too easy:** retraining without the Reuters marks costs only 0.3 to 0.5 point, because the shortcuts are
   redundant (typography, image credits, agency style). About 1,000 of the strongest features must be masked before
   the linear model approaches chance.
+- **No transfer between datasets:** trained on one dataset and tested on the other, every model falls to chance or
+  below (0.50-0.56 from LIAR to ISOT, 0.30-0.32 from ISOT to LIAR, where ISOT models call almost every statement
+  fake). Even ISOT titles break the ISOT models (0.30-0.42).
+- **Robustness:** typos barely matter (< 1 point). A negation, which flips the meaning, changes only 6-8 % of the
+  predictions on LIAR, while a paraphrase, which keeps it, changes 17-23 %: the models react to wording, not meaning.
+  On ISOT, removing the punctuation drops DistilBERT from 1.000 to 0.34, and removing the Reuters dateline drops
+  the BiLSTM by 68 points.
 - **XAI audit:** none of the strongest features of the linear models is about veracity. On LIAR they describe the
   topic and the people (Obama, Obamacare, Wisconsin) and the form of the claim (numbers and comparatives push to
   "true"). On ISOT they describe the publisher (Reuters dateline, "said on Tuesday") and the file formatting.
