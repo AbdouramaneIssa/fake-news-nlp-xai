@@ -1,0 +1,19 @@
+entraîné sur,testé sur,modèle,en domaine,macro-F1,accuracy,ROC-AUC,part prédite « vrai »,part réelle « vrai »,secondes
+LIAR,LIAR (déclarations),tfidf_lr,True,0.6266,0.6337,0.6761,0.5713,0.5666,0.0473
+LIAR,ISOT (articles),tfidf_lr,False,0.5613,0.5906,0.6227,0.71,0.5483,6.2431
+LIAR,ISOT (titres),tfidf_lr,False,0.4683,0.4822,0.5193,0.29,0.5483,0.1744
+LIAR,LIAR (déclarations),bilstm_glove,True,0.6073,0.6111,0.6503,0.5316,0.5666,0.0182
+LIAR,ISOT (articles),bilstm_glove,False,0.4957,0.5117,0.5896,0.2736,0.5483,4.1938
+LIAR,ISOT (titres),bilstm_glove,False,0.4332,0.4936,0.5469,0.1251,0.5483,0.3081
+LIAR,LIAR (déclarations),distilbert,True,0.6346,0.6469,0.671,0.6173,0.5666,0.0366
+LIAR,ISOT (articles),distilbert,False,0.5575,0.5699,0.5891,0.6189,0.5483,35.1834
+LIAR,ISOT (titres),distilbert,False,0.366,0.4655,0.4705,0.0556,0.5483,4.6705
+ISOT,LIAR (déclarations),tfidf_lr,False,0.3214,0.438,0.5534,0.0187,0.5666,0.1159
+ISOT,ISOT (articles),tfidf_lr,True,0.9918,0.9919,0.9994,0.5509,0.5483,0.049
+ISOT,ISOT (titres),tfidf_lr,False,0.4237,0.5119,0.9453,0.0606,0.5483,0.3284
+ISOT,LIAR (déclarations),bilstm_glove,False,0.302,0.4326,0.4946,0.0008,0.5666,0.1019
+ISOT,ISOT (articles),bilstm_glove,True,0.9995,0.9995,0.9999,0.5478,0.5483,0.041
+ISOT,ISOT (titres),bilstm_glove,False,0.3187,0.4551,0.7684,0.0041,0.5483,0.2844
+ISOT,LIAR (déclarations),distilbert,False,0.3039,0.4341,0.5591,0.0008,0.5666,1.5381
+ISOT,ISOT (articles),distilbert,True,1.0,1.0,1.0,0.5483,0.5483,0.0434
+ISOT,ISOT (titres),distilbert,False,0.3036,0.4277,0.4955,0.0295,0.5483,4.7246

@@ -5,11 +5,11 @@ liar2,tfidf_svm,0.631,0.532,0.029,50001,CPU
 liar2,tfidf_char_lr,0.609,1.814,0.126,49160,CPU
 liar2,bilstm_glove,0.613 ± 0.005,28.395,0.04,3954346,GPU
 liar2,distilbert,0.630 ± 0.012,138.503,0.395,66955010,GPU
-isot,majority,0.354,0.001,0.001,0,CPU
-isot,tfidf_lr,0.992,24.955,10.226,50001,CPU
-isot,tfidf_svm,0.996,25.445,10.77,50001,CPU
-isot,tfidf_char_lr,0.999,89.51,61.706,50001,CPU
-isot,bilstm_glove,0.999 ± 0.000,298.716,2.229,19928746,GPU
-isot,distilbert,1.000 ± 0.000,1854.983,381.429,66955010,GPU
+isot,majority,0.354,0.001,0.0,0,CPU
+isot,tfidf_lr,0.992,24.955,0.529,50001,CPU
+isot,tfidf_svm,0.996,25.445,0.557,50001,CPU
+isot,tfidf_char_lr,0.999,89.51,3.194,50001,CPU
+isot,bilstm_glove,0.999 ± 0.000,298.716,0.115,19928746,GPU
+isot,distilbert,1.000 ± 0.000,1854.983,19.743,66955010,GPU
 liar2 (300 phrases),LLM qwen2.5:7b few-shot,0.531,0.0,83.7,7610000000,GPU (Ollama)
 liar2 (300 phrases),"DistilBERT, mêmes 300 phrases",0.634,,,66955010,GPU
